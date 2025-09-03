@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindMe - My Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+    <div class="header">
+        <div class="nav">
+            <a href="dashboard.html" class="logo">
+                <i class="fas fa-map-marker-alt"></i>
+                FindMe
+            </a>
+            <a href="dashboard.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Dashboard
+            </a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="profile-header">
+            <h1>My Profile</h1>
+            <p>Manage your account settings and view your activity</p>
+        </div>
+
+        <!-- Profile Card -->
+        <div class="profile-card">
+            <div class="profile-banner"></div>
+            <div class="profile-info">
+                <div class="profile-avatar">JD</div>
+                <h2 class="profile-name">John Doe</h2>
+                <p class="profile-email">john.doe@university.edu</p>
+                
+                <div class="profile-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">42</span>
+                        <span class="stat-label">Locations Shared</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">18</span>
+                        <span class="stat-label">Photos Uploaded</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">156</span>
+                        <span class="stat-label">Friends</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabs Navigation -->
+        <div class="tabs">
+            <button class="tab active" data-tab="settings">Settings</button>
+            <button class="tab" data-tab="activity">Activity</button>
+            <button class="tab" data-tab="privacy">Privacy</button>
+        </div>
+
+        <!-- Settings Tab -->
+        <div class="tab-content active" id="settings">
+            <div class="settings-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" value="John">
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" value="Doe">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" value="john.doe@university.edu">
+                </div>
+                
+                <div class="form-group">
+                    <label for="studentId">Student ID</label>
+                    <input type="text" id="studentId" value="STU2023001">
+                </div>
+                
+                <div class="form-group">
+                    <label for="department">Department</label>
+                    <select id="department">
+                        <option>Computer Science</option>
+                        <option>Electrical Engineering</option>
+                        <option>Business Administration</option>
+                        <option>Mathematics</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="statusMessage">Status Message</label>
+                    <input type="text" id="statusMessage" value="Currently studying for exams!">
+                </div>
+                
+                <button class="save-btn">Save Changes</button>
+            </div>
+        </div>
+
+        <!-- Activity Tab -->
+        <div class="tab-content" id="activity">
+            <div class="activity-list">
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="activity-content">
+                        <div class="activity-title">Location Shared</div>
+                        <div class="activity-desc">You shared your location at Computer Lab 6A12</div>
+                        <div class="activity-time">2 minutes ago</div>
+                    </div>
+                </div>
+                
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <div class="activity-content">
+                        <div class="activity-title">Photo Uploaded</div>
+                        <div class="activity-desc">You added a photo to Study Lounge 3B05</div>
+                        <div class="activity-time">1 hour ago</div>
+                    </div>
+                </div>
+                
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <div class="activity-content">
+                        <div class="activity-title">Friend Added</div>
+                        <div class="activity-desc">You connected with Sarah Johnson</div>
+                        <div class="activity-time">3 hours ago</div>
+                    </div>
+                </div>
+                
+                <div class="activity-item">
+                    <div class="activity-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="activity-content">
+                        <div class="activity-title">Location Searched</div>
+                        <div class="activity-desc">You searched for available study spaces</div>
+                        <div class="activity-time">Yesterday</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Privacy Tab -->
+        <div class="tab-content" id="privacy">
+            <div class="settings-form">
+                <div class="form-group">
+                    <label>Location Visibility</label>
+                    <select>
+                        <option>Everyone</option>
+                        <option>Friends Only</option>
+                        <option>Only Me</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>Photo Visibility</label>
+                    <select>
+                        <option>Everyone</option>
+                        <option>Friends Only</option>
+                        <option>Only Me</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>Profile Visibility</label>
+                    <select>
+                        <option>Everyone</option>
+                        <option>Friends Only</option>
+                        <option>Only Me</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" checked>
+                        Allow friends to see my current location
+                    </label>
+                </div>
+                
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" checked>
+                        Notify me when friends are nearby
+                    </label>
+                </div>
+                
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox">
+                        Show offline mode
+                    </label>
+                </div>
+                
+                <button class="save-btn">Update Privacy Settings</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/profile.js"></script>
+</body>
+</html>     

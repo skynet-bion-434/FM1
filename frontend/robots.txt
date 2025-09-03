@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /backend/
+Disallow: /admin/
+Disallow: /database/
+
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# Crawl delay (requests per second)
+Crawl-delay: 1

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindMe - Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <div class="header">
+        <div class="nav">
+            <a href="dashboard.html" class="logo">
+                <i class="fas fa-map-marker-alt"></i>
+                FindMe
+            </a>
+            <div class="user-menu">
+                <div class="user-info">
+                    <div class="user-avatar">JD</div>
+                    <span>John Doe</span>
+                </div>
+                <a href="profile.html" class="profile-btn">
+                    <i class="fas fa-user-cog"></i> Profile
+                </a>
+                <a href="backend/process/logout.php" class="logout-btn">Logout</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="welcome-section">
+            <h1>Welcome to FindMe, John!</h1>
+            <p>Find your friends, discover study spaces, and navigate campus with ease</p>
+            <div class="current-location">
+                <p><i class="fas fa-map-marker-alt"></i> You're currently at: <strong>Not set</strong></p>
+            </div>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-map"></i>
+                </div>
+                <h3>Browse Locations</h3>
+                <p>Explore all available spaces across campus</p>
+                <a href="locations.html" class="feature-btn">Explore</a>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Find Friends</h3>
+                <p>See where your friends are studying</p>
+                <a href="friends.html" class="feature-btn">Find Friends</a>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-camera"></i>
+                </div>
+                <h3>Share Memories</h3>
+                <p>Upload photos of your favorite study spots</p>
+                <a href="memories.html" class="feature-btn">Share</a>
+            </div>
+        </div>
+
+        <div class="quick-stats">
+            <h2>Campus Overview</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">42</div>
+                    <div class="stat-label">Available Rooms</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">156</div>
+                    <div class="stat-label">Online Users</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">23</div>
+                    <div class="stat-label">Your Friends Online</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">87</div>
+                    <div class="stat-label">New Photos Today</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

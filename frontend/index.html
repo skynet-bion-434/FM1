@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindMe - Campus Navigation System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <div class="login-header">
+            <h1><i class="fas fa-map-marker-alt"></i> FindMe</h1>
+            <p>Navigate your campus, find your friends, discover study spaces</p>
+        </div>
+        
+        <div class="login-form">
+            <form id="loginForm" action="backend/process/login.php" method="POST">
+                <div class="form-group">
+                    <label for="email">University Email</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="email" name="email" placeholder="your.name@university.edu" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    </div>
+                </div>
+                
+                <div class="remember-forgot">
+                    <div class="remember">
+                        <input type="checkbox" id="remember" name="remember">
+                        <label for="remember">Remember me</label>
+                    </div>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+                
+                <button type="submit" class="login-button">Log In</button>
+            </form>
+            
+            <div class="signup-link">
+                Don't have an account? <a href="#" id="registerLink">Sign up here</a>
+            </div>
+            
+            <div class="demo-accounts">
+                <h3>Demo Accounts (for testing):</h3>
+                <div class="demo-account">
+                    <span>Student: student@university.edu</span>
+                    <span>Pass: 123456</span>
+                </div>
+                <div class="demo-account">
+                    <span>Faculty: professor@university.edu</span>
+                    <span>Pass: 123456</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindMe - Memories</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/memories.css">
+</head>
+<body>
+    <div class="header">
+        <div class="nav">
+            <a href="dashboard.html" class="logo">
+                <i class="fas fa-map-marker-alt"></i>
+                FindMe
+            </a>
+            <a href="dashboard.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Dashboard
+            </a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Campus Memories</h1>
+            <p>Share and explore photos from around campus</p>
+        </div>
+
+        <!-- Upload Section -->
+        <div class="upload-section">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                </div>
+                <div class="upload-text">
+                    <p>Drag & drop your photo here or click to browse</p>
+                    <p><small>Max file size: 5MB • Supported formats: JPG, PNG</small></p>
+                </div>
+            </div>
+            <button class="upload-btn">
+                <i class="fas fa-plus"></i> Upload Photo
+            </button>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+            <button class="filter-btn active">All Memories</button>
+            <button class="filter-btn">My Uploads</button>
+            <button class="filter-btn">Study Spaces</button>
+            <button class="filter-btn">Labs</button>
+            <button class="filter-btn">Common Areas</button>
+            <button class="filter-btn">Most Liked</button>
+        </div>
+
+        <!-- Memories Grid -->
+        <div class="memories-grid">
+            <!-- Memory 1 -->
+            <div class="memory-card">
+                <div class="memory-image">
+                    <i class="fas fa-image"></i>
+                </div>
+                <div class="memory-content">
+                    <div class="memory-location">
+                        <i class="fas fa-map-marker-alt"></i> Computer Lab 6A12
+                    </div>
+                    <p class="memory-description">
+                        Perfect study spot with great natural lighting and plenty of power outlets!
+                    </p>
+                    <div class="memory-meta">
+                        <div class="memory-author">
+                            <div class="author-avatar">JD</div>
+                            <span>John Doe</span>
+                        </div>
+                        <div class="memory-stats">
+                            <span class="stat"><i class="fas fa-heart"></i> 24</span>
+                            <span class="stat"><i class="fas fa-comment"></i> 8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Memory 2 -->
+            <div class="memory-card">
+                <div class="memory-image">
+                    <i class="fas fa-image"></i>
+                </div>
+                <div class="memory-content">
+                    <div class="memory-location">
+                        <i class="fas fa-map-marker-alt"></i> Library Study Room 4B02
+                    </div>
+                    <p class="memory-description">
+                        Quiet group study room with whiteboard and large table. Great for team projects!
+                    </p>
+                    <div class="memory-meta">
+                        <div class="memory-author">
+                            <div class="author-avatar">SJ</div>
+                            <span>Sarah Johnson</span>
+                        </div>
+                        <div class="memory-stats">
+                            <span class="stat"><i class="fas fa-heart"></i> 42</span>
+                            <span class="stat"><i class="fas fa-comment"></i> 12</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Memory 3 -->
+            <div class="memory-card">
+                <div class="memory-image">
+                    <i class="fas fa-image"></i>
+                </div>
+                <div class="memory-content">
+                    <div class="memory-location">
+                        <i class="fas fa-map-marker-alt"></i> Cafe Lounge Level 3
+                    </div>
+                    <p class="memory-description">
+                        Best coffee on campus! Comfortable seating and fast WiFi. Perfect for breaks between classes.
+                    </p>
+                    <div class="memory-meta">
+                        <div class="memory-author">
+                            <div class="author-avatar">MR</div>
+                            <span>Mike Rodriguez</span>
+                        </div>
+                        <div class="memory-stats">
+                            <span class="stat"><i class="fas fa-heart"></i> 67</span>
+                            <span class="stat"><i class="fas fa-comment"></i> 15</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Memory 4 -->
+            <div class="memory-card">
+                <div class="memory-image">
+                    <i class="fas fa-image"></i>
+                </div>
+                <div class="memory-content">
+                    <div class="memory-location">
+                        <i class="fas fa-map-marker-alt"></i> Open Study Area 2C15
+                    </div>
+                    <p class="memory-description">
+                        24/7 access study area with comfortable chairs and plenty of natural light during the day.
+                    </p>
+                    <div class="memory-meta">
+                        <div class="memory-author">
+                            <div class="author-avatar">EP</div>
+                            <span>Emily Parker</span>
+                        </div>
+                        <div class="memory-stats">
+                            <span class="stat"><i class="fas fa-heart"></i> 31</span>
+                            <span class="stat"><i class="fas fa-comment"></i> 6</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Load More -->
+        <div class="load-more">
+            <button class="load-btn">Load More Memories</button>
+        </div>
+    </div>
+
+    <script src="js/memories.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindMe - Room 6A12</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/room-detail.css">
+</head>
+<body>
+    <div class="header">
+        <div class="nav">
+            <a href="dashboard.html" class="logo">
+                <i class="fas fa-map-marker-alt"></i>
+                FindMe
+            </a>
+            <a href="locations.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Locations
+            </a>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Room Header -->
+        <div class="room-header">
+            <h1 class="room-title">Computer Lab 6A12</h1>
+            <p class="room-location">Level 6, Zone A, Room 12</p>
+            <div class="room-status">Available - 8 seats free</div>
+        </div>
+
+        <!-- Room Information -->
+        <div class="room-info-grid">
+            <div class="info-card">
+                <h3><i class="fas fa-info-circle"></i> Basic Info</h3>
+                <div class="info-item">
+                    <span class="info-label">Room Type:</span>
+                    <span class="info-value">Computer Lab</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Capacity:</span>
+                    <span class="info-value">30 people</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Current Occupancy:</span>
+                    <span class="info-value">22 people</span>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <h3><i class="fas fa-wifi"></i> Amenities</h3>
+                <div class="info-item">
+                    <span class="info-label">WiFi Speed:</span>
+                    <span class="info-value">100 Mbps</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Power Outlets:</span>
+                    <span class="info-value">15 available</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Computers:</span>
+                    <span class="info-value">20 stations</span>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <h3><i class="fas fa-clock"></i> Schedule</h3>
+                <div class="info-item">
+                    <span class="info-label">Open Now:</span>
+                    <span class="info-value">Yes (8 AM - 10 PM)</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Next Class:</span>
+                    <span class="info-value">2:00 PM (DBMS Lab)</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Quiet Hours:</span>
+                    <span class="info-value">No restrictions</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            <button class="action-btn btn-primary">
+                <i class="fas fa-map-marker-alt"></i>
+                I'm Here!
+            </button>
+            <button class="action-btn btn-outline">
+                <i class="fas fa-camera"></i>
+                Add Photo
+            </button>
+        </div>
+
+        <!-- Current Occupancy -->
+        <div class="occupancy-section">
+            <h2>Current Occupancy</h2>
+            <div class="occupancy-grid">
+                <div class="occupancy-card">
+                    <div class="occupancy-number">22/30</div>
+                    <div class="occupancy-label">Total Seats Filled</div>
+                </div>
+                <div class="occupancy-card">
+                    <div class="occupancy-number">8</div>
+                    <div class="occupancy-label">Available Seats</div>
+                </div>
+                <div class="occupancy-card">
+                    <div class="occupancy-number">14</div>
+                    <div class="occupancy-label">Your Friends Here</div>
+                </div>
+                <div class="occupancy-card">
+                    <div class="occupancy-number">73%</div>
+                    <div class="occupancy-label">Occupancy Rate</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Photos Section -->
+        <div class="photos-section">
+            <div class="photos-header">
+                <h2>Room Photos</h2>
+                <a href="#" class="add-photo-btn">
+                    <i class="fas fa-plus"></i>
+                    Add Photo
+                </a>
+            </div>
+            <div class="photos-grid">
+                <div class="photo-item">
+                    <i class="fas fa-image"></i>
+                </div>
+                <div class="photo-item">
+                    <i class="fas fa-image"></i>
+                </div>
+                <div class="photo-item">
+                    <i class="fas fa-image"></i>
+                </div>
+                <div class="photo-item">
+                    <i class="fas fa-image"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/room-detail.js"></script>
+</body>
+</html>

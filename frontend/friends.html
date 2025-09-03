@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindMe - Friends & Connections</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/friends.css">
+</head>
+<body>
+    <div class="header">
+        <div class="nav">
+            <a href="dashboard.html" class="logo">
+                <i class="fas fa-map-marker-alt"></i>
+                FindMe
+            </a>
+            <a href="dashboard.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Dashboard
+            </a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Friends & Connections</h1>
+            <p>Connect with friends and see who's available on campus</p>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-section">
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search for friends by name or email...">
+                <button class="search-btn">Search</button>
+            </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <button class="tab active" data-tab="friends">My Friends</button>
+            <button class="tab" data-tab="requests">Friend Requests</button>
+            <button class="tab" data-tab="suggestions">Suggestions</button>
+        </div>
+
+        <!-- Friends List -->
+        <div class="friends-container">
+            <div class="friends-list" id="friends">
+                <!-- Friend 1 -->
+                <div class="friend-card">
+                    <div class="friend-avatar">SJ</div>
+                    <div class="friend-info">
+                        <div class="friend-name">Sarah Johnson</div>
+                        <div class="friend-status">
+                            <span class="status-dot online"></span>
+                            <span class="status-online">Online</span>
+                        </div>
+                        <div class="friend-location">
+                            <i class="fas fa-map-marker-alt"></i> Library Study Room 4B02
+                        </div>
+                    </div>
+                    <div class="friend-actions">
+                        <button class="action-btn btn-primary">Message</button>
+                        <button class="action-btn btn-outline">View Profile</button>
+                    </div>
+                </div>
+
+                <!-- Friend 2 -->
+                <div class="friend-card">
+                    <div class="friend-avatar">MR</div>
+                    <div class="friend-info">
+                        <div class="friend-name">Mike Rodriguez</div>
+                        <div class="friend-status">
+                            <span class="status-dot busy"></span>
+                            <span class="status-busy">Busy - In Class</span>
+                        </div>
+                        <div class="friend-location">
+                            <i class="fas fa-map-marker-alt"></i> Computer Lab 5A08
+                        </div>
+                    </div>
+                    <div class="friend-actions">
+                        <button class="action-btn btn-primary">Message</button>
+                        <button class="action-btn btn-outline">View Profile</button>
+                    </div>
+                </div>
+
+                <!-- Friend 3 -->
+                <div class="friend-card">
+                    <div class="friend-avatar">EP</div>
+                    <div class="friend-info">
+                        <div class="friend-name">Emily Parker</div>
+                        <div class="friend-status">
+                            <span class="status-dot offline"></span>
+                            <span class="status-offline">Offline</span>
+                        </div>
+                        <div class="friend-location">
+                            <i class="fas fa-map-marker-alt"></i> Last seen: Cafe Lounge
+                        </div>
+                    </div>
+                    <div class="friend-actions">
+                        <button class="action-btn btn-primary">Message</button>
+                        <button class="action-btn btn-outline">View Profile</button>
+                    </div>
+                </div>
+
+                <!-- Friend 4 -->
+                <div class="friend-card">
+                    <div class="friend-avatar">DW</div>
+                    <div class="friend-info">
+                        <div class="friend-name">David Wilson</div>
+                        <div class="friend-status">
+                            <span class="status-dot online"></span>
+                            <span class="status-online">Online - Available</span>
+                        </div>
+                        <div class="friend-location">
+                            <i class="fas fa-map-marker-alt"></i> Open Study Area 2C15
+                        </div>
+                    </div>
+                    <div class="friend-actions">
+                        <button class="action-btn btn-primary">Message</button>
+                        <button class="action-btn btn-outline">View Profile</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Friend Requests (Hidden by default) -->
+        <div class="friends-container" id="requests" style="display: none;">
+            <div class="requests-grid">
+                <!-- Request 1 -->
+                <div class="request-card">
+                    <div class="request-header">
+                        <div class="request-avatar">LT</div>
+                        <div class="request-info">
+                            <div class="request-name">Lisa Thompson</div>
+                            <div class="request-mutual">5 mutual friends</div>
+                        </div>
+                    </div>
+                    <p>Wants to connect with you</p>
+                    <div class="request-actions">
+                        <button class="action-btn btn-primary">Accept</button>
+                        <button class="action-btn btn-outline">Decline</button>
+                    </div>
+                </div>
+
+                <!-- Request 2 -->
+                <div class="request-card">
+                    <div class="request-header">
+                        <div class="request-avatar">AK</div>
+                        <div class="request-info">
+                            <div class="request-name">Alex Kim</div>
+                            <div class="request-mutual">3 mutual friends</div>
+                        </div>
+                    </div>
+                    <p>Wants to connect with you</p>
+                    <div class="request-actions">
+                        <button class="action-btn btn-primary">Accept</button>
+                        <button class="action-btn btn-outline">Decline</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Suggestions (Hidden by default) -->
+        <div class="friends-container" id="suggestions" style="display: none;">
+            <div class="suggestions-grid">
+                <!-- Suggestion 1 -->
+                <div class="suggestion-card">
+                    <div class="suggestion-avatar">JM</div>
+                    <div class="suggestion-name">Jessica Miller</div>
+                    <div class="suggestion-mutual">8 mutual friends</div>
+                    <button class="suggestion-btn">Add Friend</button>
+                </div>
+
+                <!-- Suggestion 2 -->
+                <div class="suggestion-card">
+                    <div class="suggestion-avatar">CB</div>
+                    <div class="suggestion-name">Chris Brown</div>
+                    <div class="suggestion-mutual">6 mutual friends</div>
+                    <button class="suggestion-btn">Add Friend</button>
+                </div>
+
+                <!-- Suggestion 3 -->
+                <div class="suggestion-card">
+                    <div class="suggestion-avatar">RG</div>
+                    <div class="suggestion-name">Rachel Green</div>
+                    <div class="suggestion-mutual">4 mutual friends</div>
+                    <button class="suggestion-btn">Add Friend</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/friends.js"></script>
+</body>
+</html>

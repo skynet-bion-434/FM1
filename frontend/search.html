@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindMe - Search</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/search.css">
+</head>
+<body>
+    <div class="header">
+        <div class="nav">
+            <a href="dashboard.html" class="logo">
+                <i class="fas fa-map-marker-alt"></i>
+                FindMe
+            </a>
+            <a href="dashboard.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Dashboard
+            </a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Search FindMe</h1>
+            <p>Find locations, friends, and content across campus</p>
+        </div>
+
+        <!-- Search Hero -->
+        <div class="search-hero">
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search for rooms, friends, or photos...">
+                <button class="search-btn">Search</button>
+            </div>
+        </div>
+
+        <!-- Quick Filters -->
+        <div class="quick-filters">
+            <div class="filter-chip active">
+                <i class="fas fa-star"></i> All Results
+            </div>
+            <div class="filter-chip">
+                <i class="fas fa-map-marker-alt"></i> Locations
+            </div>
+            <div class="filter-chip">
+                <i class="fas fa-users"></i> People
+            </div>
+            <div class="filter-chip">
+                <i class="fas fa-camera"></i> Photos
+            </div>
+            <div class="filter-chip">
+                <i class="fas fa-wifi"></i> Available Now
+            </div>
+        </div>
+
+        <!-- Locations Results -->
+        <div class="results-section">
+            <div class="results-header">
+                <h2 class="results-title">Locations</h2>
+                <a href="#" class="view-all">View All</a>
+            </div>
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-image">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <div class="result-content">
+                        <h3 class="result-title">Computer Lab 6A12</h3>
+                        <div class="result-location">
+                            <i class="fas fa-map-marker-alt"></i> Level 6, Zone A
+                        </div>
+                        <p class="result-description">
+                            Computer lab with 30 stations, high-speed internet, and printing facilities.
+                        </p>
+                        <div class="result-meta">
+                            <span class="result-type">Lab</span>
+                            <div class="result-actions">
+                                <button class="action-btn btn-primary">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <div class="result-image">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="result-content">
+                        <h3 class="result-title">Library Study Room 4B02</h3>
+                        <div class="result-location">
+                            <i class="fas fa-map-marker-alt"></i> Level 4, Zone B
+                        </div>
+                        <p class="result-description">
+                            Quiet study room with whiteboard, large table, and power outlets.
+                        </p>
+                        <div class="result-meta">
+                            <span class="result-type">Study Room</span>
+                            <div class="result-actions">
+                                <button class="action-btn btn-primary">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- People Results -->
+        <div class="results-section">
+            <div class="results-header">
+                <h2 class="results-title">People</h2>
+                <a href="friends.html" class="view-all">View All Friends</a>
+            </div>
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-image">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="result-content">
+                        <h3 class="result-title">Sarah Johnson</h3>
+                        <div class="result-location">
+                            <i class="fas fa-map-marker-alt"></i> Online - Library
+                        </div>
+                        <p class="result-description">
+                            Computer Science Major • 15 mutual friends
+                        </p>
+                        <div class="result-meta">
+                            <span class="result-type">Friend</span>
+                            <div class="result-actions">
+                                <button class="action-btn btn-primary">Message</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <div class="result-image">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="result-content">
+                        <h3 class="result-title">Mike Rodriguez</h3>
+                        <div class="result-location">
+                            <i class="fas fa-map-marker-alt"></i> Busy - In Class
+                        </div>
+                        <p class="result-description">
+                            Electrical Engineering • 8 mutual friends
+                        </p>
+                        <div class="result-meta">
+                            <span class="result-type">Suggested</span>
+                            <div class="result-actions">
+                                <button class="action-btn btn-primary">Add Friend</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Searches -->
+        <div class="recent-searches">
+            <h2 class="results-title">Recent Searches</h2>
+            <ul class="recent-list">
+                <li class="recent-item">
+                    <div class="recent-text">
+                        <i class="fas fa-search recent-icon"></i>
+                        <span class="recent-query">Computer labs with printers</span>
+                    </div>
+                    <span class="recent-time">2 hours ago</span>
+                </li>
+                <li class="recent-item">
+                    <div class="recent-text">
+                        <i class="fas fa-search recent-icon"></i>
+                        <span class="recent-query">Quiet study spaces</span>
+                    </div>
+                    <span class="recent-time">Yesterday</span>
+                </li>
+                <li class="recent-item">
+                    <div class="recent-text">
+                        <i class="fas fa-search recent-icon"></i>
+                        <span class="recent-query">Sarah Johnson</span>
+                    </div>
+                    <span class="recent-time">2 days ago</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="js/search.js"></script>
+</body>
+</html>

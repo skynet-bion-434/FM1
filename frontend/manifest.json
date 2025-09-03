@@ -1,0 +1,26 @@
+{
+  "name": "FindMe - Campus Navigation",
+  "short_name": "FindMe",
+  "description": "Navigate your campus, find your friends, discover study spaces",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4a6cf7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icons/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "navigation", "social"],
+  "lang": "en-US"
+}

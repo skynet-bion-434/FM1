@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindMe - Browse Locations</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/locations.css">
+</head>
+<body>
+    <div class="header">
+        <div class="nav">
+            <a href="dashboard.html" class="logo">
+                <i class="fas fa-map-marker-alt"></i>
+                FindMe
+            </a>
+            <a href="dashboard.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Dashboard
+            </a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="page-title">
+            <h1>Browse Campus Locations</h1>
+            <p>Explore available spaces across different floors and zones</p>
+        </div>
+
+        <!-- Floor Selection -->
+        <div class="floor-selector">
+            <div class="floor-btn active">Level 1</div>
+            <div class="floor-btn">Level 2</div>
+            <div class="floor-btn">Level 3</div>
+            <div class="floor-btn">Level 4</div>
+            <div class="floor-btn">Level 5</div>
+            <div class="floor-btn">Level 6</div>
+            <div class="floor-btn">Level 7</div>
+            <div class="floor-btn">Level 8</div>
+        </div>
+
+        <!-- Zones Grid -->
+        <div class="zone-grid">
+            <!-- Zone A -->
+            <div class="zone-card">
+                <div class="zone-header">
+                    <h3>Zone A</h3>
+                    <p>Classrooms & Lecture Halls</p>
+                </div>
+                <div class="zone-content">
+                    <div class="zone-stats">
+                        <div class="stat">
+                            <div class="stat-value">12</div>
+                            <div class="stat-label">Rooms</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">8</div>
+                            <div class="stat-label">Available</div>
+                        </div>
+                    </div>
+                    <div class="zone-features">
+                        <div class="feature">
+                            <i class="fas fa-wifi"></i>
+                            <span>WiFi Available</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-plug"></i>
+                            <span>Power Outlets</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-user-friends"></i>
+                            <span>Group Study Areas</span>
+                        </div>
+                    </div>
+                    <a href="room-detail.html" class="view-rooms-btn">View Classrooms</a>
+                </div>
+            </div>
+
+            <!-- Zone B -->
+            <div class="zone-card">
+                <div class="zone-header">
+                    <h3>Zone B</h3>
+                    <p>Computer Labs & Tech Spaces</p>
+                </div>
+                <div class="zone-content">
+                    <div class="zone-stats">
+                        <div class="stat">
+                            <div class="stat-value">6</div>
+                            <div class="stat-label">Labs</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">3</div>
+                            <div class="stat-label">Available</div>
+                        </div>
+                    </div>
+                    <div class="zone-features">
+                        <div class="feature">
+                            <i class="fas fa-desktop"></i>
+                            <span>Computer Stations</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-print"></i>
+                            <span>Printing Facilities</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-network-wired"></i>
+                            <span>High-Speed Internet</span>
+                        </div>
+                    </div>
+                    <a href="room-detail.html" class="view-rooms-btn">View Labs</a>
+                </div>
+            </div>
+
+            <!-- Zone C -->
+            <div class="zone-card">
+                <div class="zone-header">
+                    <h3>Zone C</h3>
+                    <p>Study Lounges & Common Areas</p>
+                </div>
+                <div class="zone-content">
+                    <div class="zone-stats">
+                        <div class="stat">
+                            <div class="stat-value">9</div>
+                            <div class="stat-label">Spaces</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">5</div>
+                            <div class="stat-label">Available</div>
+                        </div>
+                    </div>
+                    <div class="zone-features">
+                        <div class="feature">
+                            <i class="fas fa-couch"></i>
+                            <span>Comfortable Seating</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-mug-hot"></i>
+                            <span>Refreshment Area</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-volume-mute"></i>
+                            <span>Quiet Zones</span>
+                        </div>
+                    </div>
+                    <a href="room-detail.html" class="view-rooms-btn">View Lounges</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/locations.js"></script>
+</body>
+</html>

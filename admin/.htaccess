@@ -1,0 +1,15 @@
+# Admin panel protection
+AuthType Basic
+AuthName "Admin Area"
+AuthUserFile C:\xampp\htdocs\findme\admin\.htpasswd
+Require valid-user
+
+# Prevent directory listing
+Options -Indexes
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options nosniff
+    Header always set X-Frame-Options DENY
+    Header always set X-XSS-Protection "1; mode=block"
+</IfModule>
